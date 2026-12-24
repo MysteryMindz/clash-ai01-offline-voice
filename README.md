@@ -1,4 +1,14 @@
-# Offline Voice to Local Draft (AI-01)
+# Offline Voice to Local Draft
+
+**A bounded offline Windows assistant that finds a lab report by its contents, extracts its final table, requests approval and writes a verified local message draft.**
+
+[Supported goal](#supported-goal) · [Run](#run) · [Verification](#verification)
+
+> **Project status:** Local draft-only workflow; not arbitrary desktop automation. Speech requires a pre-downloaded optional Vosk model; no message is sent.
+
+![Illustrative Offline Voice to Local Draft workflow: Request: Typed / local speech → Find: Match report contents → Approve: Review extracted table → Draft: Verify saved text](docs/portfolio-flow.svg)
+
+<sub>Animated workflow illustration; not a recording or performance result.</sub>
 
 A bounded Windows desktop prototype. One goal locates a dated plain-text lab report by its **contents**, extracts its final Markdown table, asks for approval, selects the source in File Explorer, creates a local draft in Notepad, and verifies the saved text. It never sends the draft.
 
